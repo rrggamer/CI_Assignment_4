@@ -1,0 +1,26 @@
+# =====================================================
+# CONFIG FILE สำหรับการ Train MLP โดยใช้ PSO
+# =====================================================
+
+dataset:
+  path: "AirQualityUCI.xlsx"        # path ของไฟล์ dataset
+  input_attrs: [3, 6, 8, 10, 11, 12, 13, 14]
+  target_attr: 5
+  horizons_days: [5, 10]           # วันล่วงหน้าที่ต้องทำนาย
+  cross_validation_folds: 10       # จำนวน fold
+
+mlp:
+  architectures:
+    - [8, 10, 1]
+    - [8, 20, 1]
+    - [8, 10, 10, 1]
+
+pso:
+  swarm_size: 30
+  max_iters: 50
+  inertia_weight: 0.72
+  c1: 1.49
+  c2: 1.49
+  v_max: 0.3
+
+random_seed: 42

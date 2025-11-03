@@ -1,0 +1,605 @@
+Dataset path        : AirQualityUCI.xlsx
+Input attributes    : [3, 6, 8, 10, 11, 12, 13, 14]
+Target attribute    : 5
+Horizons (days)     : [5, 10]
+Cross-val folds     : 10
+Architectures       : [[8, 10, 1], [8, 20, 1], [8, 10, 10, 1]]
+PSO params          : PSOParams(swarm_size=30, max_iters=50, w=0.72, c1=1.49, c2=1.49, v_max=0.3)
+Random seed         : 42
+====================================
+
+======================================================================
+Forecast horizon: 5 days ahead
+  After preprocessing: 8505 samples, 8 features
+
+----------------------------------------------------------------------
+Architecture: [8, 10, 1]
+  Fold 1/10 (train 7654, val 851)
+    Iter   1/50, best train MAE = 8.0247
+    Iter  11/50, best train MAE = 5.4676
+    Iter  21/50, best train MAE = 4.9763
+    Iter  31/50, best train MAE = 4.8436
+    Iter  41/50, best train MAE = 4.7816
+    Iter  50/50, best train MAE = 4.7620
+    -> Fold val MAE = 4.9545
+
+  Fold 2/10 (train 7654, val 851)
+    Iter   1/50, best train MAE = 8.7002
+    Iter  11/50, best train MAE = 6.0710
+    Iter  21/50, best train MAE = 5.0011
+    Iter  31/50, best train MAE = 4.9118
+    Iter  41/50, best train MAE = 4.8577
+    Iter  50/50, best train MAE = 4.8135
+    -> Fold val MAE = 4.8349
+
+  Fold 3/10 (train 7654, val 851)
+    Iter   1/50, best train MAE = 9.1085
+    Iter  11/50, best train MAE = 6.1705
+    Iter  21/50, best train MAE = 5.0000
+    Iter   1/50, best train MAE = 9.1085
+    Iter  11/50, best train MAE = 6.1705
+    Iter  21/50, best train MAE = 5.0000
+    Iter  11/50, best train MAE = 6.1705
+    Iter  21/50, best train MAE = 5.0000
+    Iter  21/50, best train MAE = 5.0000
+    Iter  31/50, best train MAE = 4.8871
+    Iter  41/50, best train MAE = 4.8488
+    Iter  50/50, best train MAE = 4.8273
+    -> Fold val MAE = 4.6151
+
+  Fold 4/10 (train 7654, val 851)
+    Iter   1/50, best train MAE = 8.8897
+    Iter  11/50, best train MAE = 5.5878
+    Iter  21/50, best train MAE = 5.0926
+    Iter  31/50, best train MAE = 4.9306
+    Iter  31/50, best train MAE = 4.9306
+    Iter  41/50, best train MAE = 4.8662
+    Iter  50/50, best train MAE = 4.8336
+    -> Fold val MAE = 4.9611
+
+  Fold 5/10 (train 7654, val 851)
+    Iter   1/50, best train MAE = 8.4966
+    Iter  11/50, best train MAE = 5.7744
+    Iter  21/50, best train MAE = 5.0490
+    Iter  31/50, best train MAE = 4.8872
+    Iter  41/50, best train MAE = 4.8219
+    Iter  50/50, best train MAE = 4.7951
+    -> Fold val MAE = 4.7693
+
+  Fold 6/10 (train 7655, val 850)
+    Iter   1/50, best train MAE = 8.7232
+    Iter  11/50, best train MAE = 6.0266
+    Iter  21/50, best train MAE = 4.9174
+    Iter  31/50, best train MAE = 4.8597
+    Iter  41/50, best train MAE = 4.8033
+    Iter  50/50, best train MAE = 4.7738
+    -> Fold val MAE = 4.9553
+
+  Fold 7/10 (train 7655, val 850)
+    Iter   1/50, best train MAE = 8.6037
+    Iter  11/50, best train MAE = 5.8733
+    Iter  21/50, best train MAE = 4.9039
+    Iter  31/50, best train MAE = 4.8242
+    Iter  41/50, best train MAE = 4.7764
+    Iter  50/50, best train MAE = 4.7518
+    -> Fold val MAE = 4.9827
+
+  Fold 8/10 (train 7655, val 850)
+    Iter   1/50, best train MAE = 9.2446
+    Iter  11/50, best train MAE = 5.8889
+    Iter  21/50, best train MAE = 4.9855
+    Iter  31/50, best train MAE = 4.8650
+    Iter  41/50, best train MAE = 4.7992
+    Iter  50/50, best train MAE = 4.7696
+    -> Fold val MAE = 5.0041
+
+  Fold 9/10 (train 7655, val 850)
+    Iter   1/50, best train MAE = 9.3416
+    Iter  11/50, best train MAE = 6.2227
+    Iter  21/50, best train MAE = 4.9897
+    Iter  31/50, best train MAE = 4.8530
+    Iter  41/50, best train MAE = 4.8086
+    Iter  50/50, best train MAE = 4.7473
+    -> Fold val MAE = 4.6623
+
+  Fold 10/10 (train 7655, val 850)
+    Iter   1/50, best train MAE = 8.6000
+    Iter  11/50, best train MAE = 5.6917
+    Iter  21/50, best train MAE = 5.1147
+    Iter  31/50, best train MAE = 4.8735
+    Iter  41/50, best train MAE = 4.7998
+    Iter  50/50, best train MAE = 4.7652
+    -> Fold val MAE = 4.5406
+
+Result horizon=5 days, arch=[8, 10, 1]:
+  Fold MAEs: [4.95448356 4.83493316 4.61507765 4.96114545 4.76925718 4.95534901
+ 4.98266038 5.0041478  4.66234294 4.54055948]
+  Mean MAE = 4.8280, Std = 0.1624
+
+----------------------------------------------------------------------
+Architecture: [8, 20, 1]
+  Fold 1/10 (train 7654, val 851)
+    Iter   1/50, best train MAE = 7.0781
+    Iter  11/50, best train MAE = 5.2657
+    Iter  21/50, best train MAE = 4.9282
+    Iter  31/50, best train MAE = 4.8343
+    Iter  41/50, best train MAE = 4.8006
+    Iter  50/50, best train MAE = 4.7762
+    -> Fold val MAE = 4.9905
+
+  Fold 2/10 (train 7654, val 851)
+    Iter   1/50, best train MAE = 8.9473
+    Iter  11/50, best train MAE = 5.2907
+    Iter  21/50, best train MAE = 5.0018
+    Iter  31/50, best train MAE = 4.9012
+    Iter  41/50, best train MAE = 4.8494
+    Iter  50/50, best train MAE = 4.8318
+    -> Fold val MAE = 4.8893
+
+  Fold 3/10 (train 7654, val 851)
+    Iter   1/50, best train MAE = 8.0601
+    Iter  11/50, best train MAE = 5.2322
+    Iter  21/50, best train MAE = 5.0065
+    Iter  31/50, best train MAE = 4.9461
+    Iter  41/50, best train MAE = 4.8798
+    Iter  50/50, best train MAE = 4.8639
+    -> Fold val MAE = 4.6107
+
+  Fold 4/10 (train 7654, val 851)
+    Iter   1/50, best train MAE = 8.4894
+    Iter  11/50, best train MAE = 5.3953
+    Iter  21/50, best train MAE = 4.9802
+    Iter  31/50, best train MAE = 4.8504
+    Iter  41/50, best train MAE = 4.7988
+    Iter  50/50, best train MAE = 4.7584
+    -> Fold val MAE = 4.8835
+
+  Fold 5/10 (train 7654, val 851)
+    Iter   1/50, best train MAE = 8.9650
+    Iter  11/50, best train MAE = 5.5822
+    Iter  21/50, best train MAE = 5.0481
+    Iter  31/50, best train MAE = 4.8954
+    Iter  41/50, best train MAE = 4.8460
+    Iter  50/50, best train MAE = 4.7753
+    -> Fold val MAE = 4.7993
+
+  Fold 6/10 (train 7655, val 850)
+    Iter   1/50, best train MAE = 8.6565
+    Iter  11/50, best train MAE = 5.6007
+    Iter  21/50, best train MAE = 5.1026
+    Iter  31/50, best train MAE = 4.9074
+    Iter  41/50, best train MAE = 4.8206
+    Iter  50/50, best train MAE = 4.7722
+    -> Fold val MAE = 4.9424
+
+  Fold 7/10 (train 7655, val 850)
+    Iter   1/50, best train MAE = 8.6844
+    Iter  11/50, best train MAE = 5.5337
+    Iter  21/50, best train MAE = 4.9307
+    Iter  31/50, best train MAE = 4.7958
+    Iter  41/50, best train MAE = 4.7553
+    Iter  50/50, best train MAE = 4.7350
+    -> Fold val MAE = 4.9797
+
+  Fold 8/10 (train 7655, val 850)
+    Iter   1/50, best train MAE = 8.6062
+    Iter  11/50, best train MAE = 5.4751
+    Iter  21/50, best train MAE = 5.0586
+    Iter  31/50, best train MAE = 4.9192
+    Iter  41/50, best train MAE = 4.8389
+    Iter  50/50, best train MAE = 4.8093
+    -> Fold val MAE = 4.9836
+
+  Fold 9/10 (train 7655, val 850)
+    Iter   1/50, best train MAE = 8.4968
+    Iter  11/50, best train MAE = 5.3594
+    Iter  21/50, best train MAE = 4.9227
+    Iter  31/50, best train MAE = 4.8486
+    Iter  41/50, best train MAE = 4.7997
+    Iter  50/50, best train MAE = 4.7853
+    -> Fold val MAE = 4.6528
+
+  Fold 10/10 (train 7655, val 850)
+    Iter   1/50, best train MAE = 8.5475
+    Iter  11/50, best train MAE = 5.1081
+    Iter  21/50, best train MAE = 4.9340
+    Iter  31/50, best train MAE = 4.8766
+    Iter  41/50, best train MAE = 4.8196
+    Iter  50/50, best train MAE = 4.8062
+    -> Fold val MAE = 4.5532
+
+Result horizon=5 days, arch=[8, 20, 1]:
+  Fold MAEs: [4.99048982 4.88932919 4.61065042 4.88346069 4.79934651 4.94238554
+ 4.97966154 4.98357237 4.65282491 4.55324634]
+  Mean MAE = 4.8285, Std = 0.1574
+
+----------------------------------------------------------------------
+Architecture: [8, 10, 10, 1]
+  Fold 1/10 (train 7654, val 851)
+    Iter   1/50, best train MAE = 7.7737
+    Iter  11/50, best train MAE = 5.5416
+    Iter  21/50, best train MAE = 5.0472
+    Iter  31/50, best train MAE = 4.8920
+    Iter  41/50, best train MAE = 4.8429
+    Iter  50/50, best train MAE = 4.8096
+    -> Fold val MAE = 5.0058
+
+  Fold 2/10 (train 7654, val 851)
+    Iter   1/50, best train MAE = 8.6306
+    Iter  11/50, best train MAE = 5.6344
+    Iter  21/50, best train MAE = 4.9158
+    Iter  31/50, best train MAE = 4.8815
+    Iter  41/50, best train MAE = 4.8645
+    Iter  50/50, best train MAE = 4.8432
+    -> Fold val MAE = 4.7705
+
+  Fold 3/10 (train 7654, val 851)
+    Iter   1/50, best train MAE = 8.3406
+    Iter  11/50, best train MAE = 5.6169
+    Iter  21/50, best train MAE = 4.9610
+    Iter  31/50, best train MAE = 4.8472
+    Iter  41/50, best train MAE = 4.8322
+    Iter  50/50, best train MAE = 4.8044
+    -> Fold val MAE = 4.6074
+
+  Fold 4/10 (train 7654, val 851)
+    Iter   1/50, best train MAE = 8.8066
+    Iter  11/50, best train MAE = 5.3041
+    Iter  21/50, best train MAE = 4.9474
+    Iter  31/50, best train MAE = 4.8795
+    Iter  41/50, best train MAE = 4.8419
+    Iter  50/50, best train MAE = 4.8239
+    -> Fold val MAE = 4.9376
+
+  Fold 5/10 (train 7654, val 851)
+    Iter   1/50, best train MAE = 8.9219
+    Iter  11/50, best train MAE = 5.2970
+    Iter  21/50, best train MAE = 4.9299
+    Iter  31/50, best train MAE = 4.8643
+    Iter  41/50, best train MAE = 4.8430
+    Iter  50/50, best train MAE = 4.8171
+    -> Fold val MAE = 4.8247
+
+  Fold 6/10 (train 7655, val 850)
+    Iter   1/50, best train MAE = 8.4197
+    Iter  11/50, best train MAE = 5.4769
+    Iter  21/50, best train MAE = 4.9858
+    Iter  31/50, best train MAE = 4.8864
+    Iter  41/50, best train MAE = 4.8541
+    Iter  50/50, best train MAE = 4.8335
+    -> Fold val MAE = 5.0652
+
+  Fold 7/10 (train 7655, val 850)
+    Iter   1/50, best train MAE = 8.3159
+    Iter  11/50, best train MAE = 5.7334
+    Iter  21/50, best train MAE = 5.0047
+    Iter  31/50, best train MAE = 4.9227
+    Iter  41/50, best train MAE = 4.8515
+    Iter  50/50, best train MAE = 4.8084
+    -> Fold val MAE = 4.9848
+
+  Fold 8/10 (train 7655, val 850)
+    Iter   1/50, best train MAE = 8.3894
+    Iter  11/50, best train MAE = 5.8370
+    Iter  21/50, best train MAE = 5.0756
+    Iter  31/50, best train MAE = 4.9599
+    Iter  41/50, best train MAE = 4.8849
+    Iter  50/50, best train MAE = 4.8712
+    -> Fold val MAE = 5.0715
+
+  Fold 9/10 (train 7655, val 850)
+    Iter   1/50, best train MAE = 8.4279
+    Iter  11/50, best train MAE = 5.4877
+    Iter  21/50, best train MAE = 4.9847
+    Iter  31/50, best train MAE = 4.8863
+    Iter  41/50, best train MAE = 4.8501
+    Iter  50/50, best train MAE = 4.8342
+    -> Fold val MAE = 4.7182
+
+  Fold 10/10 (train 7655, val 850)
+    Iter   1/50, best train MAE = 8.2751
+    Iter  11/50, best train MAE = 5.6208
+    Iter  21/50, best train MAE = 4.9949
+    Iter  31/50, best train MAE = 4.9063
+    Iter  41/50, best train MAE = 4.8565
+    Iter  50/50, best train MAE = 4.8335
+    -> Fold val MAE = 4.6229
+
+Result horizon=5 days, arch=[8, 10, 10, 1]:
+  Fold MAEs: [5.00584686 4.77046757 4.60738823 4.93755249 4.82465412 5.06515373
+ 4.98482561 5.07148974 4.71815311 4.62287551]
+  Mean MAE = 4.8608, Std = 0.1671
+
+======================================================================
+Forecast horizon: 10 days ahead
+  After preprocessing: 8395 samples, 8 features
+
+----------------------------------------------------------------------
+Architecture: [8, 10, 1]
+  Fold 1/10 (train 7555, val 840)
+    Iter   1/50, best train MAE = 8.0366
+    Iter  11/50, best train MAE = 5.4347
+    Iter  21/50, best train MAE = 4.9481
+    Iter  31/50, best train MAE = 4.8219
+    Iter  41/50, best train MAE = 4.7878
+    Iter  50/50, best train MAE = 4.7602
+    -> Fold val MAE = 4.7947
+
+  Fold 2/10 (train 7555, val 840)
+    Iter   1/50, best train MAE = 8.6802
+    Iter  11/50, best train MAE = 6.0409
+    Iter  21/50, best train MAE = 4.9466
+    Iter  31/50, best train MAE = 4.8466
+    Iter  41/50, best train MAE = 4.8222
+    Iter  50/50, best train MAE = 4.8080
+    -> Fold val MAE = 4.8762
+
+  Fold 3/10 (train 7555, val 840)
+    Iter   1/50, best train MAE = 9.0527
+    Iter  11/50, best train MAE = 6.2199
+    Iter  21/50, best train MAE = 5.0463
+    Iter  31/50, best train MAE = 4.9027
+    Iter  41/50, best train MAE = 4.8347
+    Iter  50/50, best train MAE = 4.7949
+    -> Fold val MAE = 4.7461
+
+  Fold 4/10 (train 7555, val 840)
+    Iter   1/50, best train MAE = 8.9030
+    Iter  11/50, best train MAE = 5.5790
+    Iter  21/50, best train MAE = 5.0634
+    Iter  31/50, best train MAE = 4.9170
+    Iter  41/50, best train MAE = 4.8502
+    Iter  50/50, best train MAE = 4.8072
+    -> Fold val MAE = 4.7210
+
+  Fold 5/10 (train 7555, val 840)
+    Iter   1/50, best train MAE = 8.4611
+    Iter  11/50, best train MAE = 5.7360
+    Iter  21/50, best train MAE = 5.1211
+    Iter  31/50, best train MAE = 4.9479
+    Iter  41/50, best train MAE = 4.8635
+    Iter  50/50, best train MAE = 4.8109
+    -> Fold val MAE = 4.8470
+
+  Fold 6/10 (train 7556, val 839)
+    Iter   1/50, best train MAE = 8.7550
+    Iter  11/50, best train MAE = 5.9419
+    Iter  21/50, best train MAE = 5.1139
+    Iter  31/50, best train MAE = 4.9442
+    Iter  41/50, best train MAE = 4.8646
+    Iter  50/50, best train MAE = 4.8198
+    -> Fold val MAE = 4.9352
+
+  Fold 7/10 (train 7556, val 839)
+    Iter   1/50, best train MAE = 8.6062
+    Iter  11/50, best train MAE = 5.9001
+    Iter  21/50, best train MAE = 4.9307
+    Iter  31/50, best train MAE = 4.8373
+    Iter  41/50, best train MAE = 4.7803
+    Iter  50/50, best train MAE = 4.7713
+    -> Fold val MAE = 4.6871
+
+  Fold 8/10 (train 7556, val 839)
+    Iter   1/50, best train MAE = 9.2348
+    Iter  11/50, best train MAE = 5.8822
+    Iter  21/50, best train MAE = 4.9571
+    Iter  31/50, best train MAE = 4.8159
+    Iter  41/50, best train MAE = 4.7692
+    Iter  50/50, best train MAE = 4.7500
+    -> Fold val MAE = 4.8604
+
+  Fold 9/10 (train 7556, val 839)
+    Iter   1/50, best train MAE = 9.3433
+    Iter  11/50, best train MAE = 6.2250
+    Iter  21/50, best train MAE = 5.0129
+    Iter  31/50, best train MAE = 4.8716
+    Iter  41/50, best train MAE = 4.8094
+    Iter  50/50, best train MAE = 4.7448
+    -> Fold val MAE = 4.7117
+
+  Fold 10/10 (train 7556, val 839)
+    Iter   1/50, best train MAE = 8.5214
+    Iter  11/50, best train MAE = 5.6300
+    Iter  21/50, best train MAE = 4.9768
+    Iter  31/50, best train MAE = 4.8153
+    Iter  41/50, best train MAE = 4.7631
+    Iter  50/50, best train MAE = 4.7359
+    -> Fold val MAE = 4.9511
+
+Result horizon=10 days, arch=[8, 10, 1]:
+  Fold MAEs: [4.79467626 4.8762079  4.74614348 4.72104217 4.84704289 4.93518019
+ 4.68707878 4.86036304 4.71165707 4.95111258]
+  Mean MAE = 4.8131, Std = 0.0899
+
+----------------------------------------------------------------------
+Architecture: [8, 20, 1]
+  Fold 1/10 (train 7555, val 840)
+    Iter   1/50, best train MAE = 7.0770
+    Iter  11/50, best train MAE = 5.2236
+    Iter  21/50, best train MAE = 4.9114
+    Iter  31/50, best train MAE = 4.8151
+    Iter  41/50, best train MAE = 4.7714
+    Iter  50/50, best train MAE = 4.7350
+    -> Fold val MAE = 4.7524
+
+  Fold 2/10 (train 7555, val 840)
+    Iter   1/50, best train MAE = 8.9338
+    Iter  11/50, best train MAE = 5.2827
+    Iter  21/50, best train MAE = 4.9350
+    Iter  31/50, best train MAE = 4.8103
+    Iter  41/50, best train MAE = 4.7791
+    Iter  50/50, best train MAE = 4.7577
+    -> Fold val MAE = 4.7676
+
+  Fold 3/10 (train 7555, val 840)
+    Iter   1/50, best train MAE = 8.0196
+    Iter  11/50, best train MAE = 5.1579
+    Iter  21/50, best train MAE = 4.8837
+    Iter  31/50, best train MAE = 4.8189
+    Iter  41/50, best train MAE = 4.7732
+    Iter  50/50, best train MAE = 4.7544
+    -> Fold val MAE = 4.7415
+
+  Fold 4/10 (train 7555, val 840)
+    Iter   1/50, best train MAE = 8.5439
+    Iter  11/50, best train MAE = 5.4008
+    Iter  21/50, best train MAE = 5.0101
+    Iter  31/50, best train MAE = 4.8875
+    Iter  41/50, best train MAE = 4.8210
+    Iter  50/50, best train MAE = 4.7670
+    -> Fold val MAE = 4.6865
+
+  Fold 5/10 (train 7555, val 840)
+    Iter   1/50, best train MAE = 8.9062
+    Iter  11/50, best train MAE = 5.3965
+    Iter  21/50, best train MAE = 4.9000
+    Iter  31/50, best train MAE = 4.8173
+    Iter  41/50, best train MAE = 4.7849
+    Iter  50/50, best train MAE = 4.7701
+    -> Fold val MAE = 4.7154
+
+  Fold 6/10 (train 7556, val 839)
+    Iter   1/50, best train MAE = 8.6806
+    Iter  11/50, best train MAE = 5.6408
+    Iter  21/50, best train MAE = 5.1469
+    Iter  31/50, best train MAE = 4.9124
+    Iter  41/50, best train MAE = 4.8243
+    Iter  50/50, best train MAE = 4.7899
+    -> Fold val MAE = 4.8647
+
+  Fold 7/10 (train 7556, val 839)
+    Iter   1/50, best train MAE = 8.6809
+    Iter  11/50, best train MAE = 5.5327
+    Iter  21/50, best train MAE = 4.8962
+    Iter  31/50, best train MAE = 4.7948
+    Iter  41/50, best train MAE = 4.7678
+    Iter  50/50, best train MAE = 4.7515
+    -> Fold val MAE = 4.7160
+
+  Fold 8/10 (train 7556, val 839)
+    Iter   1/50, best train MAE = 8.6225
+    Iter  11/50, best train MAE = 5.2227
+    Iter  21/50, best train MAE = 4.9812
+    Iter  31/50, best train MAE = 4.8237
+    Iter  41/50, best train MAE = 4.7619
+    Iter  50/50, best train MAE = 4.7382
+    -> Fold val MAE = 4.9208
+
+  Fold 9/10 (train 7556, val 839)
+    Iter   1/50, best train MAE = 8.5003
+    Iter  11/50, best train MAE = 5.2241
+    Iter  21/50, best train MAE = 4.8731
+    Iter  31/50, best train MAE = 4.8398
+    Iter  41/50, best train MAE = 4.7700
+    Iter  50/50, best train MAE = 4.7543
+    -> Fold val MAE = 4.7282
+
+  Fold 10/10 (train 7556, val 839)
+    Iter   1/50, best train MAE = 8.4656
+    Iter  11/50, best train MAE = 5.0389
+    Iter  21/50, best train MAE = 4.8839
+    Iter  31/50, best train MAE = 4.8327
+    Iter  41/50, best train MAE = 4.7649
+    Iter  50/50, best train MAE = 4.7232
+    -> Fold val MAE = 4.9386
+
+Result horizon=10 days, arch=[8, 20, 1]:
+  Fold MAEs: [4.75238092 4.76757563 4.74152097 4.6865149  4.71543997 4.86471672
+ 4.7160358  4.92075379 4.7281784  4.93857104]
+  Mean MAE = 4.7832, Std = 0.0861
+
+----------------------------------------------------------------------
+Architecture: [8, 10, 10, 1]
+  Fold 1/10 (train 7555, val 840)
+    Iter   1/50, best train MAE = 7.7874
+    Iter  11/50, best train MAE = 5.5610
+    Iter  21/50, best train MAE = 5.0784
+    Iter  31/50, best train MAE = 4.9342
+    Iter  41/50, best train MAE = 4.8475
+    Iter  50/50, best train MAE = 4.8213
+    -> Fold val MAE = 4.8421
+
+  Fold 2/10 (train 7555, val 840)
+    Iter   1/50, best train MAE = 8.6131
+    Iter  11/50, best train MAE = 5.6254
+    Iter  21/50, best train MAE = 4.9828
+    Iter  31/50, best train MAE = 4.9077
+    Iter  41/50, best train MAE = 4.8663
+    Iter  50/50, best train MAE = 4.8503
+    -> Fold val MAE = 4.8510
+
+  Fold 3/10 (train 7555, val 840)
+    Iter   1/50, best train MAE = 8.2759
+    Iter  11/50, best train MAE = 5.5732
+    Iter  21/50, best train MAE = 4.9949
+    Iter  31/50, best train MAE = 4.8838
+    Iter  41/50, best train MAE = 4.8100
+    Iter  50/50, best train MAE = 4.7802
+    -> Fold val MAE = 4.8798
+
+  Fold 4/10 (train 7555, val 840)
+    Iter   1/50, best train MAE = 8.8231
+    Iter  11/50, best train MAE = 5.3596
+    Iter  21/50, best train MAE = 4.9622
+    Iter  31/50, best train MAE = 4.8855
+    Iter  41/50, best train MAE = 4.8450
+    Iter  50/50, best train MAE = 4.8275
+    -> Fold val MAE = 4.8045
+
+  Fold 5/10 (train 7555, val 840)
+    Iter   1/50, best train MAE = 8.8690
+    Iter  11/50, best train MAE = 5.2796
+    Iter  21/50, best train MAE = 4.9871
+    Iter  31/50, best train MAE = 4.9118
+    Iter  41/50, best train MAE = 4.8615
+    Iter  50/50, best train MAE = 4.7945
+    -> Fold val MAE = 4.7905
+
+  Fold 6/10 (train 7556, val 839)
+    Iter   1/50, best train MAE = 8.4363
+    Iter  11/50, best train MAE = 5.4638
+    Iter  21/50, best train MAE = 5.0304
+    Iter  31/50, best train MAE = 4.8791
+    Iter  41/50, best train MAE = 4.8287
+    Iter  50/50, best train MAE = 4.8110
+    -> Fold val MAE = 4.8569
+
+  Fold 7/10 (train 7556, val 839)
+    Iter   1/50, best train MAE = 8.3142
+    Iter  11/50, best train MAE = 5.7574
+    Iter  21/50, best train MAE = 5.1123
+    Iter  31/50, best train MAE = 4.9432
+    Iter  41/50, best train MAE = 4.8625
+    Iter  50/50, best train MAE = 4.8335
+    -> Fold val MAE = 4.7646
+
+  Fold 8/10 (train 7556, val 839)
+    Iter   1/50, best train MAE = 8.3783
+    Iter  11/50, best train MAE = 5.7697
+    Iter  21/50, best train MAE = 5.0285
+    Iter  31/50, best train MAE = 4.8706
+    Iter  41/50, best train MAE = 4.7797
+    Iter  50/50, best train MAE = 4.7570
+    -> Fold val MAE = 4.8103
+
+  Fold 9/10 (train 7556, val 839)
+    Iter   1/50, best train MAE = 8.4533
+    Iter  11/50, best train MAE = 5.4521
+    Iter  21/50, best train MAE = 4.9906
+    Iter  31/50, best train MAE = 4.8652
+    Iter  41/50, best train MAE = 4.8428
+    Iter  50/50, best train MAE = 4.8191
+    -> Fold val MAE = 4.7900
+
+  Fold 10/10 (train 7556, val 839)
+    Iter   1/50, best train MAE = 8.2126
+    Iter  11/50, best train MAE = 5.4648
+    Iter  21/50, best train MAE = 5.0268
+    Iter  31/50, best train MAE = 4.8920
+    Iter  41/50, best train MAE = 4.7968
+    Iter  50/50, best train MAE = 4.7818
+    -> Fold val MAE = 5.0492
+
+Result horizon=10 days, arch=[8, 10, 10, 1]:
+  Fold MAEs: [4.84214283 4.85101086 4.8798485  4.80451113 4.79054947 4.8569497
+ 4.76457522 4.8102842  4.78995342 5.049176
